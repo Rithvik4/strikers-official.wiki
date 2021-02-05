@@ -10,3 +10,5 @@
 
 
 ___THIS IS OUR LOGO___
+
+![](https://cdn.discordapp.com/avatars/752496117144485938/2d08d28acca5c380c439e301bd390df5.webp?size=1024) 
